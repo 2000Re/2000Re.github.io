@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 4チャンネルのサイトのサイトマップをまとめたもの(サイトマップのインデックス)。
+     Search Console でルート https://2000re.github.io/ を登録している場合は、これを1つ送信すれば4つとも読まれる -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://2000re.github.io/wait-that-big/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://2000re.github.io/guess-from-space/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://2000re.github.io/painted-when/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://2000re.github.io/too-close-to-tell/sitemap.xml</loc></sitemap>
+</sitemapindex>
