@@ -2,5 +2,4 @@
 <!-- チャンネルのサイトのサイトマップをまとめたもの(サイトマップのインデックス)。
      Search Console でルート https://2000re.github.io/ を登録している場合は、これを1つ送信すればすべて読まれる -->
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap><loc>https://2000re.github.io/painted-when/sitemap.xml</loc></sitemap>
 </sitemapindex>
