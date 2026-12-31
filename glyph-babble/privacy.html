@@ -22,7 +22,7 @@
 <header><div class="bar"><a class="name" href="./">Can You Say This?</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div></header>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Effective date: December 29, 2026</p>
+  <p class="muted">Effective date: December 31, 2026</p>
   <p>This Privacy Policy explains how <strong>Glyph Babble Uploader</strong> (“the App”) handles information. The App is a small open-source program (<a href="https://github.com/2000Re/glyph-babble">github.com/2000Re/glyph-babble</a>) that makes short videos of kaomoji and symbols being read out loud and posts them to the Can You Say This? YouTube channel. The channel operator runs it for their own channel only.</p>
 
   <h2>YouTube API Services</h2>
@@ -34,22 +34,24 @@
   <h2>Information the App accesses</h2>
   <p>When the channel operator authorizes the App with their Google account, the App asks for these permissions:</p>
   <ul>
-    <li><code>youtube.upload</code> — to upload videos to the operator’s channel.</li>
-    <li><code>youtube.readonly</code> — to read the ID and name of the authorized channel, so the App can stop if it is about to upload to the wrong channel.</li>
+    <li><code>youtube.upload</code> — to upload videos and their thumbnails to the operator’s channel.</li>
+    <li><code>youtube.readonly</code> — to read the ID and name of the authorized channel, so the App can stop if it is about to upload to the wrong channel; and to read the public view, like and comment counts of the channel’s own videos and the channel’s subscriber count, once a day.</li>
   </ul>
-  <p>The App does not access comments, subscribers, watch history, or any other data about viewers or other YouTube users.</p>
+  <p>The App reads only these totals. It does not read the text or authors of comments, the identities of subscribers, watch history, or any other data about viewers or other YouTube users.</p>
 
   <h2>Information the App stores</h2>
   <ul>
-    <li><strong>Credentials.</strong> The OAuth client ID, client secret, refresh token and channel ID are stored encrypted as GitHub Actions secrets in the operator’s repository. They are used only to get an access token for the uploads described above. Access tokens are kept in memory only while an upload job is running.</li>
+    <li><strong>Credentials.</strong> The OAuth client ID, client secret, refresh token and channel ID are stored encrypted as GitHub Actions secrets in the operator’s repository. They are used only to get an access token for the uploads and reads described above. Access tokens are kept in memory only while a job is running.</li>
     <li><strong>Upload history.</strong> To avoid posting the same episode twice, the App records, for each upload, the episode ID, video title, video ID, privacy setting and upload time in a public file in the repository (<code>upload_history.json</code>). It contains no personal information.</li>
+    <li><strong>View counts.</strong> The daily totals described above are recorded, for each video, in public files in the repository (<code>stats.json</code>, <code>stats.md</code>) so the operator can see which videos are watched. They contain no personal information.</li>
+    <li><strong>Requests.</strong> When a viewer asks in a comment for a text to be read, the operator may add that text to a public file in the repository (<code>requests.json</code>) by hand. Only the text to be read is stored, never the comment itself or the name of the person who wrote it.</li>
   </ul>
 
   <h2>This website</h2>
   <p>This website (2000re.github.io/glyph-babble) is hosted on GitHub Pages. It sets no cookies of its own, uses no analytics, and does not collect information about visitors. GitHub may process technical information such as IP addresses when serving the pages (see GitHub’s privacy statement).</p>
 
   <h2>How information is used and shared</h2>
-  <p>The information above is used only to upload videos to the operator’s channel. It is not sold, shared with third parties, or used for advertising. The only service the App sends data to is Google (the YouTube Data API).</p>
+  <p>The information above is used only to upload videos to the operator’s channel and to see how they are watched. It is not sold, shared with third parties, or used for advertising. The only service the App sends data to is Google (the YouTube Data API).</p>
 
   <h2>Revoking access and deleting data</h2>
   <p>The channel operator can revoke the App’s access at any time in the <a href="https://security.google.com/settings/security/permissions">security settings of their Google account</a> (third-party apps with account access). Deleting the GitHub Actions secrets deletes the stored credentials. Uploaded videos can be deleted in YouTube Studio.</p>
