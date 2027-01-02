@@ -35,6 +35,7 @@
   <p>When the channel operator authorizes the App with their Google account, the App asks for these permissions:</p>
   <ul>
     <li><code>youtube.upload</code> — to upload videos and their thumbnails to the operator’s channel.</li>
+    <li><code>youtube</code> — to create one playlist per voice on the operator’s channel and add each uploaded video to its playlist. The App uses this permission only for those playlists.</li>
     <li><code>youtube.readonly</code> — to read the ID and name of the authorized channel, so the App can stop if it is about to upload to the wrong channel; and to read the public view, like and comment counts of the channel’s own videos and the channel’s subscriber count, once a day; and, when the operator runs a check by hand, the titles and descriptions of the channel’s own videos, to find symbols that should not be used (only the episode and the symbols found are shown, and nothing is stored).</li>
   </ul>
   <p>The App reads only these totals. It does not read the text or authors of comments, the identities of subscribers, watch history, or any other data about viewers or other YouTube users.</p>
